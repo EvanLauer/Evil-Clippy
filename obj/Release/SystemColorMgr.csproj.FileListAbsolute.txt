@@ -1,0 +1,9 @@
+C:\Users\Evan\source\repos\SystemColorMgr\bin\Release\SystemColorMgr.exe.config
+C:\Users\Evan\source\repos\SystemColorMgr\bin\Release\SystemColorMgr.exe
+C:\Users\Evan\source\repos\SystemColorMgr\bin\Release\SystemColorMgr.pdb
+C:\Users\Evan\source\repos\SystemColorMgr\obj\Release\SystemColorMgr.Form1.resources
+C:\Users\Evan\source\repos\SystemColorMgr\obj\Release\SystemColorMgr.Properties.Resources.resources
+C:\Users\Evan\source\repos\SystemColorMgr\obj\Release\SystemColorMgr.csproj.GenerateResource.cache
+C:\Users\Evan\source\repos\SystemColorMgr\obj\Release\SystemColorMgr.csproj.CoreCompileInputs.cache
+C:\Users\Evan\source\repos\SystemColorMgr\obj\Release\SystemColorMgr.exe
+C:\Users\Evan\source\repos\SystemColorMgr\obj\Release\SystemColorMgr.pdb
